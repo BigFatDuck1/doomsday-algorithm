@@ -4,6 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import { createBrowserRouter, RouterProvider } from "react-router";
 import Home from "./Home";
+import Child from "./Child";
 
 const router = createBrowserRouter([
   {
@@ -13,6 +14,9 @@ const router = createBrowserRouter([
   {
     path: "home",
     element: <Home />,
+    children: [
+      { path: "child", element: <Child /> }
+    ]
   },
 ]);
 
